@@ -11,9 +11,13 @@
 
 The homepage pairs the original puppy with a custom IMAO wordmark on a blue sky. The first caption remains “he knows. but he is just dog.” Clicking the puppy or Next meme cycles through six jokes. Save meme creates a square PNG locally. About contains the Robinhood Chain context and non-affiliation notice.
 
-The Sites production target is [IMAO](https://imao-dog.adam-kim491824.chatgpt.site) with owner-only access. The separate private GitHub source destination is [commongits-hub/imao](https://github.com/commongits-hub/imao). Keep the Sites origin and its history separate from the GitHub snapshot. See [decision 0003](docs/decisions/0003-release-targets.md).
+Use [IMAO on GitHub Pages](https://commongits-hub.github.io/imao/) as the primary link. The [public repository](https://github.com/commongits-hub/imao) uses `main` for source and `gh-pages` for the static site. The older Sites origin has a separate history. See [decision 0003](docs/decisions/0003-release-targets.md).
 
 ## Last Completed Work
+
+- 2026-12-18 — Switched the primary link to GitHub Pages. The account plan required a public repository. Adam selected public visibility for the existing source and history. GitHub serves the static branch at `/imao/` over HTTPS.
+
+- 2026-12-18 — Made the homepage public at Adam’s request and checked anonymous access, caption changes and PNG download. GitHub was private at this stage.
 
 - 2026-12-18 — Rebuilt the home page as a responsive meme poster. See `docs/decisions/0002-interactive-poster.md`. Local previews and six exported PNGs are in the ignored `outputs/imao-renewal/` directory.
 
@@ -48,4 +52,4 @@ pnpm run build
 
 ## Notes For Next Codex
 
-Use Caveman mode. This is an early meme homepage, not a full NFT collection site yet. The site is configured for `https://imao-dog.adam-kim491824.chatgpt.site`.
+Use Caveman mode. This is an early meme homepage, not a full NFT collection site yet. Use `node scripts/build-pages.mjs` for GitHub Pages. The older Sites instance at `https://imao-dog.adam-kim491824.chatgpt.site` has its own release process.

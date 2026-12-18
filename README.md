@@ -1,6 +1,6 @@
 # IMAO Homepage
 
-[IMAO homepage](https://imao-dog.adam-kim491824.chatgpt.site) · Owner-only access
+[Open IMAO on GitHub Pages](https://commongits-hub.github.io/imao/)
 
 > In My Alpha Opinion, he is definitely just dog.
 
@@ -13,11 +13,15 @@ pnpm install
 pnpm run dev
 ```
 
-## Build
+## GitHub Pages
 
 ```powershell
-pnpm run build
+node scripts/build-pages.mjs
 ```
+
+The static site is written to `outputs/imao-pages/`. The root of the `gh-pages` branch contains only the generated site, artwork, fonts and licenses. The `main` branch holds the source. Check the page under `/imao/` and test **Save meme** before publishing.
+
+Use `pnpm run build` for the separate Vinext build.
 
 ## Notes
 

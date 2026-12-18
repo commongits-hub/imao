@@ -6,7 +6,7 @@
 
 ## Current Status
 
-The project is a Vinext/Next-style Sites app. The homepage is an interactive poster with the existing puppy, six short jokes, and client-side PNG export. Clothing, trait sets, and Cash Cat-style NFT variants remain deferred. The hosted version is still restricted.
+The project is a Vinext/Next-style Sites app. The homepage is an interactive poster with the existing puppy, six short jokes, and client-side PNG export. Clothing, trait sets, and Cash Cat-style NFT variants remain deferred. The homepage is public and requires no login.
 
 ## Operating Rules
 
@@ -54,7 +54,7 @@ pnpm run build
 ## External Services
 
 - Robinhood Chain is referenced as the meme setting.
-- Sites hosts the owner-only homepage. GitHub holds the private project snapshot under `commongits-hub/imao`.
+- GitHub Pages hosts the homepage at https://commongits-hub.github.io/imao/. Both the source on `main` and static files on `gh-pages` are public in `commongits-hub/imao`.
 
 ## Known Risks
 
